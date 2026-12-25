@@ -1,0 +1,6 @@
+{
+  "name": "CuidoOma",
+  "description": "Control médico estricto, monitoreo visual/auditivo y coordinación familiar para Omaira del Carmen Velásquez de Silva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
